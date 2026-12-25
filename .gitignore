@@ -1,0 +1,23 @@
+# 运行时生成的数据与备份（含真实业务数据，禁止入库）
+/data/
+/_rescue_*/
+*.db
+*.db-shm
+*.db-wal
+*.snapshot
+*.roomdb
+*.modb
+
+# 本地运行配置（可能含访问令牌）
+/dcview.json
+
+# 编译产物与备份
+/DCView.exe
+/DCView.exe.*
+*.exe
+
+# 工作区笔记
+/.workbuddy/
+
+# 旧截图 / 测试产物
+web/1.jpg
